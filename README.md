@@ -23,3 +23,6 @@ Link: https://www.youtube.com/@KhoifeeDev
 
 # FB PAGE  
 Link: https://www.facebook.com/profile.php?id=61580055315599  
+
+# IG  
+https://www.instagram.com/khoifeedev/  
