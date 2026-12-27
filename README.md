@@ -1,4 +1,4 @@
-# FranOnLinezz
+# FranOnLinezzz
 pog guy with an even pogger aura ;}  
 **itch.io:** https://franaxus.itch.io/  
 **personal site:**  
